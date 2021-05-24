@@ -42,7 +42,7 @@ A tech geek is interested in automating the cleaning task at home and looking fo
 *FUNCTIONS*
 |NUMBER|FUNCTIONS|
 |------|---------|
-|1.|To wipe dust accumulated on the vehicles.|
+|1.|To wipe dust accumulated on the window.|
 |2.|A sprayer can be used to clean efficiently.|
 |3.| Should clean the surface before wiping.|
 
