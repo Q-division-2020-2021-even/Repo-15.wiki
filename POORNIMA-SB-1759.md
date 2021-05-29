@@ -1,5 +1,5 @@
 # INFORMATION GATHERING PHASE-TASK AID
-## TASK 1-Result table for individual work for student 02(Alphabetical ordering of names)
+## TASK 1-Result table for individual work for student 04(Alphabetical ordering of names)
  NAME-POORNIMA SB, 
  ROLL NO.-1759
 |Sl.No.| Link addresss| List the products features, what all it does |Mechanical components| Electronic components |
