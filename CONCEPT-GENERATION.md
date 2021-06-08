@@ -21,12 +21,14 @@
 
 ##  MOROHOLOGICAL CHART
 
-|****SUB-FUNCTIONS****|****MEANS 1****|****MEANS 2****|****MEANS 3****|
-|---------------------|---------------|---------------|---------------|
-|wiping tool| Brush | Cloth | Sponge|
-|Provision for holding the machine| Fly-screen Swivel Clips | Clamps | Hook |
-|Energy source | Mechanical driven | Battery | Mechanically |
-|Solutions| Water |Detergent solution| Dry cleaning|
+|****SUB-FUNCTIONS****|****MEANS 1****|****MEANS 2****|****MEANS 3****|****MEANS 4****|
+|---------------------|---------------|---------------|---------------|----------------|
+|wiping tool| Brush | Cloth | Sponge||
+|Provision for holding the machine| Fly-screen Swivel Clips | Clamps | Hook ||
+|Energy source | Mechanical driven | Battery | Mechanically ||
+|Solutions| Water |Detergent solution| Dry cleaning||
+
+
  
 
 
