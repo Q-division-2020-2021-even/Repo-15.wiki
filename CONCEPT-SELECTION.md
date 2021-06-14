@@ -39,4 +39,8 @@
 ||Attachment of tool|-6|As suction cup are used the machine may not hold window properly.|
 ||Cost|-5|As metal are used it cost more.|
 
+## SELECTED DESIGN DRAWING
+
+![](https://github.com/Q-division-2020-2021-even/Repo-15/blob/main/exploration1.jpeg?raw=true)
+
 
