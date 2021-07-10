@@ -12,7 +12,7 @@
 |----|---------|---------------------------------------|--------------------------|---------|
 |1.|BASE | LCP PLASTIC | 220mmX240mmX15mm | 1 |
 |2.|CLAMP| STEEL | C-CLAMP | 1 |
-|3.|BOLT|METAL| | 10 |
+|3.|BOLT|METAL| CONNECTS TO SURFACES | 10 |
 |4.|WIPING CLIP | ACRYLIC | HOLDS BOTH THE WIPERS | 2 |
 |5.|BOTTLE| PLASTIC | HOLDS THE CLEANSING SOLUTION | 1 |
 |6.|ROTATOR ROD | ACRYLIC | 135mmX15mmX10mm,FIXED TO DC MOTOR SHAFT   | 1 |
