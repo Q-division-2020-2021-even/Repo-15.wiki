@@ -6,6 +6,7 @@
 
 # SUB-SYSTEM WISE FLOW CHART
 ## 1]WORKING UNIT:
+![](https://github.com/Q-division-2020-2021-even/Repo-15/blob/main/WORKING%20UNIT%20FLOW%20CHART.jpeg?raw=true)
 
 # SUB-SYSTEM WISE BILL OF MATERIAL
 ## 1] HOLDING UNIT 
