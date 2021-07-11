@@ -45,4 +45,8 @@
 * [CIRCUIT DIAGRAM](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/MODELING-SYSTEMS-INTEGRATION#circuit-diagram)
 * [BILL OF MATERIALS](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/MODELING-SYSTEMS-INTEGRATION#bill-of-material)
 
+***MOTOR SIZING AND BATTERY SIZING***
+* [MOTOR SIZING](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/MOTOR-SIZING-AND-BATTERY-SIZING#motor-sizing)
+* [BATTERY SIZING](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/MOTOR-SIZING-AND-BATTERY-SIZING#battery-sizing)
+
 
