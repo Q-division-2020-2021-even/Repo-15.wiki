@@ -1,7 +1,7 @@
 # 3D MODEL
 ![](https://github.com/Q-division-2020-2021-even/Repo-15/blob/main/3D%20MODEL.jpeg?raw=true)
 # FLOW CHART 
-![](https://github.com/Q-division-2020-2021-even/Repo-15/blob/main/FLOW%20CHART.jpeg?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-15/blob/main/flow%20chart%201.jpeg?raw=true)
 
 
 # CIRCUIT DIAGRAM
