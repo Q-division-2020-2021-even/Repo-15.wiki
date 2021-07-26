@@ -30,7 +30,7 @@
 * [SELECTED DESIGN DRAWING](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/CONCEPT-SELECTION#selected-design-drawing)
 
 ***PRODUCT ARCHITECTURE***
-* [FUCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/PRODUCT-ARCHITECTURE#function-clustering)
+* [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/PRODUCT-ARCHITECTURE#function-clustering)
 * [IDENTIFIED SUB-SYSTEMS](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
 * [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
 
