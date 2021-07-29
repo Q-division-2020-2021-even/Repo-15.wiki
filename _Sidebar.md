@@ -51,5 +51,6 @@
 
 
 ***ATTACHMENTS OF ALL THE 3D PART MODEL***
+* [3D MODEL PARTS FILE](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/3d-model-parts-file)
 
 
