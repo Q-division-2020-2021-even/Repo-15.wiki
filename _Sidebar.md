@@ -55,6 +55,6 @@
 
 
 ***VIDEO***
-* [VIDEO LINK]()
+* [VIDEO LINK](https://github.com/Q-division-2020-2021-even/Repo-15/wiki/VIDEO)
 
 
